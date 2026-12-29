@@ -11,15 +11,34 @@ Free, open-source, **formula-driven Excel / Google Sheets audit workbooks (`.xls
 
 ## Complete 2026–2027 Audit Toolkit Directory
 
-| Jurisdiction | Statutory Scope | 3-Tab Formula Workbook | Markdown Checklist | Browser-Local Web Tools |
-| :--- | :--- | :---: | :---: | :--- |
-| **US Federal Student Loans** | **PSLF Vault** (120-Payment Matrix • PSLF Buyback • 2027 OBBBA RAP vs. IBR) | [Download `.xlsx`](workbooks/01_US_PSLF_Buyback_2027_RAP_IBR_Model.xlsx) | [Checklist](checklists/01_us_pslf_buyback_2027_rap.md) | [Live Zero-Login Calculator](https://pslfvault-site.745791315.workers.dev/calculator) • [Guides](https://pslfvault-site.745791315.workers.dev/guides) |
-| **US • UK • Canada • Australia** | **LabProof R&D** (US IRS Form 6765 • UK HMRC ERIS/AIF • CA CRA T661 • AU ATO R&DTI) | [Download `.xlsx`](workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx) | [Checklist](checklists/02_4country_rd_tax_credit_audit.md) | [Live Zero-Login Calculator](https://labproof-site.745791315.workers.dev/calculator) • [Guides](https://labproof-site.745791315.workers.dev/guides) |
-| **Australia & Canada** | **HolidayShield** (ATO TR 2026/1 • PCG 2026/3 • CRA Section 67.7) | [Download `.xlsx`](workbooks/03_AU_ATO_PCG2026_CA_CRA_s67_7_Holiday_Home_Audit.xlsx) | [Checklist](checklists/03_au_ato_pcg2026_ca_cra_s67_7.md) | [Live Zero-Login Calculator](https://holidayshield-site.745791315.workers.dev/calculator) • [Guides](https://holidayshield-site.745791315.workers.dev/guides) |
-| **United Kingdom HMRC IHT** | **GiftVault UK** (HMRC Form IHT403 • IHTA 1984 s.21 • April 2027 Pension IHT) | [Download `.xlsx`](workbooks/04_UK_HMRC_IHT403_Page8_Apr2027_Pension_IHT_Model.xlsx) | [Checklist](checklists/04_uk_hmrc_iht403_apr2027_pension_iht.md) | [Live Zero-Login Calculator](https://giftvault-site.745791315.workers.dev/calculator) • [Guides](https://giftvault-site.745791315.workers.dev/guides) |
-| **US S-Corporation Tax** | **CorpVault S-Corp** (IRC § 280A(g) • IRC § 62(c) • Form 1120-S • Heavy SUV § 280F) | [Download `.xlsx`](workbooks/05_US_SCorp_Augusta_Rule_280Ag_Accountable_Plan.xlsx) | [Checklist](checklists/05_us_scorp_augusta_rule_sinopoli.md) | [Live Zero-Login Calculator](https://corpvault-site.745791315.workers.dev/calculator) • [Guides](https://corpvault-site.745791315.workers.dev/guides) |
-| **US Real Estate & Airbnb Tax** | **REPS & STR Vault** (IRC § 469 • 100h STR Loophole • 750h REPS • Schedule E) | [Download `.xlsx`](workbooks/06_US_STR_100h_Cleaner_Outrank_REPS_Section469_Log.xlsx) | [Checklist](checklists/06_us_str_100h_cleaner_outrank_reps.md) | [Live Zero-Login Calculator](https://repsvault-site.745791315.workers.dev/calculator) • [Guides](https://repsvault-site.745791315.workers.dev/guides) |
-| **US Overtime Tax & Pay Audit** | **TrueStub** (2025–2028 OBBBA • Form W-2 Box 12 Code TT • FLSA Audit) | [Download `.xlsx`](workbooks/07_US_W2_Code_TT_Overtime_FLSA_Shift_Paystub_Audit.xlsx) | [Checklist](checklists/07_us_w2_code_tt_overtime_flsa.md) | [Live Zero-Login Calculator](https://truestub-site.745791315.workers.dev/calculator) • [Guides](https://truestub-site.745791315.workers.dev/guides) |
+| Jurisdiction | Statutory Scope | 3-Tab Formula Workbook | Markdown Checklist | Browser-Local Web Tools & 2027 Form Mappers | 30-Sec Policy Video |
+| :--- | :--- | :---: | :---: | :--- | :---: |
+| **US Federal Student Loans** | **PSLF Vault** (120-Payment Matrix • PSLF Buyback • 2027 OBBBA RAP vs. IBR) | [Download `.xlsx`](workbooks/01_US_PSLF_Buyback_2027_RAP_IBR_Model.xlsx) | [Checklist](checklists/01_us_pslf_buyback_2027_rap.md) | [Calculator](https://pslfvault-site.745791315.workers.dev/calculator) • [2027 Form Map](https://pslfvault-site.745791315.workers.dev/tax-season-2027) • [Guides](https://pslfvault-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/DNR-xgR_W7w) |
+| **US • UK • Canada • Australia** | **LabProof R&D** (US IRS Form 6765 Sec. G • UK HMRC AIF • CA CRA T661 • AU R&DTI) | [Download `.xlsx`](workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx) | [Checklist](checklists/02_4country_rd_tax_credit_audit.md) | [Calculator](https://labproof-site.745791315.workers.dev/calculator) • [2027 Form Map](https://labproof-site.745791315.workers.dev/tax-season-2027) • [Guides](https://labproof-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/TFN9OPDtk84) |
+| **Australia & Canada** | **HolidayShield** (ATO TR 2026/1 • PCG 2026/D1 • CRA Form T776 s.67.7) | [Download `.xlsx`](workbooks/03_AU_ATO_PCG2026_CA_CRA_s67_7_Holiday_Home_Audit.xlsx) | [Checklist](checklists/03_au_ato_pcg2026_ca_cra_s67_7.md) | [Calculator](https://holidayshield-site.745791315.workers.dev/calculator) • [2027 Form Map](https://holidayshield-site.745791315.workers.dev/tax-season-2027) • [Guides](https://holidayshield-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/YP1H6g2rm5U) |
+| **United Kingdom HMRC IHT** | **GiftVault UK** (HMRC Form IHT403 Page 8 • IHTA 1984 s.21 • Apr 2027 Pension IHT) | [Download `.xlsx`](workbooks/04_UK_HMRC_IHT403_Page8_Apr2027_Pension_IHT_Model.xlsx) | [Checklist](checklists/04_uk_hmrc_iht403_apr2027_pension_iht.md) | [Calculator](https://giftvault-site.745791315.workers.dev/calculator) • [2027 Form Map](https://giftvault-site.745791315.workers.dev/tax-season-2027) • [Guides](https://giftvault-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/cDwvIHUfgys) |
+| **US S-Corporation Tax** | **CorpVault S-Corp** (IRC § 280A(g) • IRC § 62(c) • Form 1120-S • Heavy SUV § 280F) | [Download `.xlsx`](workbooks/05_US_SCorp_Augusta_Rule_280Ag_Accountable_Plan.xlsx) | [Checklist](checklists/05_us_scorp_augusta_rule_sinopoli.md) | [Calculator](https://corpvault-site.745791315.workers.dev/calculator) • [2027 Form Map](https://corpvault-site.745791315.workers.dev/tax-season-2027) • [Guides](https://corpvault-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/4Cacd43vjc8) |
+| **US Real Estate & Airbnb Tax** | **REPS & STR Vault** (IRC § 469 • 100h STR Loophole • 750h REPS • Schedule E / 8582) | [Download `.xlsx`](workbooks/06_US_STR_100h_Cleaner_Outrank_REPS_Section469_Log.xlsx) | [Checklist](checklists/06_us_str_100h_cleaner_outrank_reps.md) | [Calculator](https://repsvault-site.745791315.workers.dev/calculator) • [2027 Form Map](https://repsvault-site.745791315.workers.dev/tax-season-2027) • [Guides](https://repsvault-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/1qdHhxI0noY) |
+| **US Overtime Tax & Pay Audit** | **TrueStub** (2025–2028 OBBBA • W-2 Box 12 Code TT • Schedule 1-A • FLSA) | [Download `.xlsx`](workbooks/07_US_W2_Code_TT_Overtime_FLSA_Shift_Paystub_Audit.xlsx) | [Checklist](checklists/07_us_w2_code_tt_overtime_flsa.md) | [Calculator](https://truestub-site.745791315.workers.dev/calculator) • [2027 Form Map](https://truestub-site.745791315.workers.dev/tax-season-2027) • [Guides](https://truestub-site.745791315.workers.dev/guides) | [Watch Short](https://youtube.com/shorts/4IlE5ePN63o) |
+
+---
+
+## Free 1-Line Embeddable Calculators for CPA Firms, Tax Blogs & Newsletters
+
+Every statutory calculator above also ships a clean, headerless `/embed` endpoint (100% browser-local math, zero cookies, zero client financial data ever transmitted) that CPA firms, Enrolled Agents, UK IFAs, and personal-finance publishers can drop into any client portal or tax-season guide:
+
+```html
+<!-- Example: US S-Corp 14-Day Augusta Rule & Accountable Plan Calculator -->
+<iframe
+  src="https://corpvault-site.745791315.workers.dev/embed"
+  width="100%" height="640"
+  style="border:0;border-radius:18px;overflow:hidden;"
+  loading="lazy"
+  title="S-Corp Augusta Rule & Accountable Plan Statutory Calculator">
+</iframe>
+```
+
+Replace the `src` host with any of the 7 endpoints (`pslfvault-site`, `labproof-site`, `holidayshield-site`, `giftvault-site`, `corpvault-site`, `repsvault-site`, or `truestub-site`) + `/embed`.
 
 ---
 
