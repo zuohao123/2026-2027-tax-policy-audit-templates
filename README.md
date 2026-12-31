@@ -7,6 +7,10 @@ Free, open-source, **formula-driven Excel / Google Sheets audit workbooks (`.xls
 
 > **Zero macros. Zero email walls. Zero bank/FSA/payroll logins.** Every spreadsheet uses transparent native Excel formulas (`IF`, `MIN`, `MAX`, `SUM`, `SUMIF`, `COUNTIF`) and conditional formatting that open cleanly in Microsoft Excel, Google Sheets, LibreOffice Calc, and Apple Numbers.
 
+
+> **Live Interactive Browser Portal (GitHub Pages • Hospital & Corporate Firewall Friendly):**
+> **[Launch All 7 Interactive Statutory Cliff Calculators & 42 Guides on GitHub.io &rarr;](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/)**
+
 ---
 
 ## Complete 2026–2027 Audit Toolkit Directory
@@ -39,6 +43,66 @@ Every statutory calculator above also ships a clean, headerless `/embed` endpoin
 ```
 
 Replace the `src` host with any of the 7 endpoints (`pslfvault-site`, `labproof-site`, `holidayshield-site`, `giftvault-site`, `corpvault-site`, `repsvault-site`, or `truestub-site`) + `/embed`.
+
+---
+
+## Complete 2026–2027 Statutory Deep-Dive Guides (42 Worked-Example Articles)
+
+### REPS & STR Vault (US Real Estate & Airbnb Tax — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-str-loophole-100-hour-reps-calculator.html))
+- [The 100-Hour STR Loophole Cleaner Trap: How One Turnover Cleaner Freezes Your $60K W-2 Tax Refund](https://repsvault-site.745791315.workers.dev/guides/str-loophole-100-hour-cleaner-outrank-trap) — *Temp. Reg. §1.469-5T(a)(3) • The #1 STR Audit Killer*
+- [7.0-Day Average Guest Stay Math & Spouse Hour Rules: 100-Hour STR Loophole vs. 750-Hour REPS](https://repsvault-site.745791315.workers.dev/guides/7-day-average-stay-rule-spouse-hours-str-vs-reps) — *Treas. Reg. §1.469-1T • STR Loophole vs. 750h REPS*
+- [What U.S. Tax Court Strips Out of §469 Time Logs: Disallowed 'Investor Hours' vs. Operational Proof](https://repsvault-site.745791315.workers.dev/guides/tax-court-disallowed-investor-hours-section-469) — *U.S. Tax Court Case Law • Temp. Reg. §1.469-5T(f)(2)(ii)*
+- [Missed Cost Segregation on a 2023–2025 Short-Term Rental? How Form 3115 (DCN 7) Unlocks Catch-Up §481(a) Deductions](https://repsvault-site.745791315.workers.dev/guides/form-3115-dcn-7-missed-str-cost-segregation-bonus-depreciation) — *IRS Form 3115 (DCN 7) • Missed Prior-Year Cost Seg*
+- [Selling a Cost-Segregated Rental: Form 4797 Recapture (§1245 vs. §1250) & Unlocking Suspended Passive Losses](https://repsvault-site.745791315.workers.dev/guides/section-1245-1250-depreciation-recapture-selling-str-form-4797) — *IRC §1245, §1250 & §469(g) • Selling a Rental on Form 4797*
+- [750-Hour REPS Disaster Alert: Why Forgetting the Reg. §1.469-9(g) Grouping Election Keeps Your Rentals Passive!](https://repsvault-site.745791315.workers.dev/guides/reg-1-469-9g-grouping-election-reps-multiple-rentals) — *Treas. Reg. §1.469-9(g) • Mandatory REPS Grouping Statement*
+
+### CorpVault S-Corp (US S-Corporation Tax — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html))
+- [Sinopoli v. Commissioner Explained: How to Make Your S-Corp 14-Day Augusta Rule Deduction Audit-Proof](https://corpvault-site.745791315.workers.dev/guides/sinopoli-v-commissioner-augusta-rule-14-day-cliff) — *U.S. Tax Court • T.C. Memo 2023-105 & IRC §280A(g)*
+- [S-Corp Accountable Plan Home-Office Guide (IRC §62(c)): Actual Expense Math, 60-Day Rule & No Double-Dipping](https://corpvault-site.745791315.workers.dev/guides/s-corp-accountable-plan-home-office-irc-62c) — *IRC §62(c) • Form 1120-S Line 19 (+ Resolution Snippet)*
+- [6,000+ lb Heavy SUV Bonus Depreciation & the >50.0% IRC §280F Business-Use Recapture Cliff](https://corpvault-site.745791315.workers.dev/guides/heavy-suv-6000-lb-gvwr-section-280f-mileage-log) — *IRC §280F & §179 • 6,000+ lb GVWR Vehicles*
+- [2026 IRS Mid-Year Mileage Rate Split ($0.725 vs. $0.760/mi) & S-Corp Year-End Accountable Plan Cutoff](https://corpvault-site.745791315.workers.dev/guides/2026-irs-mid-year-mileage-rate-split-s-corp-accountable-plan) — *2026 IRS Mileage Split • $0.725 H1 / $0.760 H2*
+- [The Dual W-2 + Side S-Corp FICA Trap: Why Excess Employer 6.2% Social Security Tax Is Permanently Lost](https://corpvault-site.745791315.workers.dev/guides/dual-w2-plus-s-corp-social-security-fica-overpayment-trap) — *IRC §3121 & §31(b) • Full-Time W-2 + Side S-Corp*
+- [S-Corp Augusta Rule Board Minutes & Rental Invoice Template (+ Why Issuing Yourself a 1099-MISC Triggers an IRS Notice)](https://corpvault-site.745791315.workers.dev/guides/augusta-rule-14-day-board-minutes-invoice-template-1120s) — *Form 1120-S Line 11 • No 1099-MISC Mismatch Trap*
+
+### TrueStub (US Overtime Tax & Pay Audit — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html))
+- [2026–2027 'No Tax on Overtime' Explained: Why Only the FLSA 0.5× Premium (W-2 Code TT) Is Deductible](https://truestub-site.745791315.workers.dev/guides/no-tax-on-overtime-w2-box-12-code-tt-schedule-1a) — *2025–2028 OBBBA • Schedule 1-A & W-2 Code TT*
+- [29 CFR §778.207 Nurse & Shift-Worker Overtime Audit: Did Payroll Leave Your Night Differential Out of 1.5×?](https://truestub-site.745791315.workers.dev/guides/nurse-night-shift-differential-flsa-weighted-overtime) — *29 CFR §778.207 • Hospital & Shift Payroll Audit (+ HR Email)*
+- [Interrupted 30-Minute Auto-Deducted Meal Breaks & 15-Minute Timeclock Rounding: Hidden Overtime Audit](https://truestub-site.745791315.workers.dev/guides/auto-deducted-30-minute-meal-breaks-kronos-rounding) — *29 CFR §785.19 • Interrupted Lunches & Rounding*
+- [January 2027 W-2 Box 12 Code TT Mismatch Guide: What to Do If Your Employer Under-Reported Your Overtime Deduction](https://truestub-site.745791315.workers.dev/guides/january-2027-w2-box-12-code-tt-mismatch-final-paystub-audit) — *January 2027 W-2 Alert • Box 12 Code TT Verification*
+- [Married Nurses & PSLF Couples Beware: Why Married Filing Separately Gets $0 Overtime Deduction (+ MAGI Phase-Out Table)](https://truestub-site.745791315.workers.dev/guides/married-filing-separately-mfs-zero-overtime-deduction-magi-phaseout) — *IRC §225(c) & (d) • MFS Cliff & $150K/$300K Phase-Out*
+- [California 12-Hour Nurse Shifts & Union Daily Overtime vs. Federal FLSA >40-Hour Rule on W-2 Code TT](https://truestub-site.745791315.workers.dev/guides/california-daily-overtime-double-time-vs-federal-flsa-code-tt) — *3×12h Nurse Shifts & State Daily OT • FLSA >40h Rule*
+
+### PSLF Vault (US Federal Student Loans — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html))
+- [Exact Verbatim PSLF Buyback Wording, SAVE Forbearance Eligibility & the 90-Day Payment Rule (2026–2027)](https://pslfvault-site.745791315.workers.dev/guides/pslf-buyback-verbatim-wording-90-day-rule) — *StudentAid.gov Reconsideration • 34 CFR §685.219*
+- [2027 OBBBA Repayment Assistance Plan (RAP) vs. New & Old IBR: PSLF Payment Math Compared](https://pslfvault-site.745791315.workers.dev/guides/2027-obbba-rap-vs-ibr-pslf-comparison) — *2026–2027 Repayment Reform • RAP vs. IBR*
+- [PSLF Married Filing Separately (MFS) vs. Jointly (MFJ): Isolating Spouse AGI Under IBR & RAP](https://pslfvault-site.745791315.workers.dev/guides/pslf-married-filing-separately-vs-jointly) — *Tax Strategy • Married PSLF Borrowers*
+- [The 10-Year Standard Cap Trap: Why High-Income Doctors & Nurses Pay Thousands Less on New IBR Than 2027 RAP](https://pslfvault-site.745791315.workers.dev/guides/pslf-10-year-standard-cap-new-ibr-vs-rap-high-income) — *20 U.S.C. §1098e • High-Income Physician & Nurse Cap*
+- [PSLF Form W-2 Box b EIN Audit: Contracted Hospital Staffing Groups, CA/TX Direct-Hire Exceptions & Month-120 ECF Rules](https://pslfvault-site.745791315.workers.dev/guides/pslf-w2-employer-ein-contracted-physician-group-trap) — *34 CFR §685.219(c) • Form W-2 Box b EIN Audit*
+- [Recovering Missing PSLF Months After MOHELA & StudentAid.gov Platform Migrations (+ Copyable Reconsideration Note)](https://pslfvault-site.745791315.workers.dev/guides/mohela-edfinancial-platform-transition-missing-pslf-months) — *Servicer Platform Audit • Missing Payment Proof*
+
+### GiftVault UK (United Kingdom HMRC IHT — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/uk-april-2027-pension-iht403-section-21-calculator.html))
+- [6 April 2027 UK Pension IHT Rules: Unused SIPPs, the £2M RNRB Taper & 67% Effective Double Tax](https://giftvault-site.745791315.workers.dev/guides/april-2027-uk-pension-sipp-40-percent-iht-trap) — *UK Autumn Budget Reform • Effective 6 April 2027*
+- [HMRC Form IHT403 Page 8 (Boxes 20–22): How to Prove Unlimited Section 21 Gifts Out of Surplus Income](https://giftvault-site.745791315.workers.dev/guides/hmrc-form-iht403-section-21-surplus-income-guide) — *IHTA 1984 Section 21 • Form IHT403 Page 8*
+- [Why 25% Tax-Free Pension Cash (PCLS) & 5% Bond Withdrawals Fail as 'Income' on IHT403 (+ Letter Template)](https://giftvault-site.745791315.workers.dev/guides/pcls-25-percent-lump-sum-capital-vs-income-iht403) — *Probate Firewall • Copyable s.21 Letter of Intent*
+- [Before 6 April 2027: Should UK Landlords & Retirees Accelerate SIPP Drawdown or Spend SPV Director's Loans First?](https://giftvault-site.745791315.workers.dev/guides/uk-sipp-drawdown-vs-spv-director-loan-before-april-2027-iht) — *6 April 2027 Strategy • SIPP vs. SPV Director's Loan*
+- [The UK 7-Year Inheritance Tax Taper Relief Myth: Why Gifts Under £325,000 Get ZERO Tax Discount on Death](https://giftvault-site.745791315.workers.dev/guides/uk-7-year-pet-taper-relief-myth-325k-nrb-trap) — *IHTA 1984 Section 7(4) • The #1 7-Year Gift Myth*
+- [Paying Grandchildren's Private School Fees (+20% VAT) & Junior ISAs/SIPPs Tax-Free Under Section 21](https://giftvault-site.745791315.workers.dev/guides/grandparent-school-fees-junior-isa-sipp-section-21-iht) — *Grandparent Estate Planning • School Fees & Junior SIPPs*
+
+### HolidayShield (Australia & Canada Short-Term Rentals — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html))
+- [ATO TR 2026/1 & PCG 2026/3 Explained: How Blocking School Holidays Triggers Red-Zone Denial](https://holidayshield-site.745791315.workers.dev/guides/ato-tr-2026-1-pcg-2026-3-holiday-home-zones) — *Australia ATO • Effective 1 July 2026*
+- [Canada CRA Section 67.7 STR Expense Disallowance: Permit Gaps, A × (B/C) Math & Unlimited Reassessment](https://holidayshield-site.745791315.workers.dev/guides/cra-section-67-7-str-non-compliant-deduction-ban) — *Canada CRA • Form T776 & ITA s.67.7*
+- [Airbnb Gross Earnings vs. Host Fees & ATO PCG 2026/2 'Mates Rates' Family-Stay Cap Explained](https://holidayshield-site.745791315.workers.dev/guides/airbnb-gross-vs-net-payout-mates-rates-apportionment) — *AU & CA Platform Data-Matching • PCG 2026/2*
+- [December–January Australian Summer Holiday Home Alert: Capture Live Local Comps Now to Pass ATO PCG 2026/3](https://holidayshield-site.745791315.workers.dev/guides/australia-peak-summer-holiday-comp-screenshot-checklist-pcg-2026-3) — *Australia Summer Peak Alert • Dec–Jan Window*
+- [Canada Airbnb $30,000 GST/HST Registration & the 15% Commercial Resale Tax Trap Explained](https://holidayshield-site.745791315.workers.dev/guides/canada-str-gst-hst-30000-threshold-sale-cgt-trap) — *Canada Excise Tax Act • Airbnb GST/HST & Resale Trap*
+- [BC Provincial STR Registry & Toronto/Vancouver License Audit: Year-End Proof to Protect Form T776 Deductions](https://holidayshield-site.745791315.workers.dev/guides/bc-ontario-str-principal-residence-license-dec-31-audit) — *BC STR Registry & Toronto/Vancouver • Form T776*
+
+### LabProof R&D (US • UK • Canada • Australia R&D — [Interactive GitHub.io Calculator](https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html))
+- [IRS Form 6765 Section G (2026–2027): Business Component Reporting, $1.5M Exemption & $500K QSB Payroll Offset](https://labproof-site.745791315.workers.dev/guides/irs-form-6765-section-g-2026-2027-guide) — *United States • IRC §41 & Form 6765*
+- [UK HMRC ERIS (27% Credit at 30% Intensity) vs. Merged RDEC & Mandatory AIF Filing Guide](https://labproof-site.745791315.workers.dev/guides/uk-hmrc-eris-27-percent-aif-compliance) — *United Kingdom • HMRC ERIS & Merged Scheme*
+- [Canada CRA Form T661 (350/700/350 Word Caps) & Australia 43.5% R&DTI Contemporaneous Log Guide](https://labproof-site.745791315.workers.dev/guides/canada-sred-t661-word-limits-australia-rdti) — *Canada SR&ED (T661) & Australia R&DTI (43.5%)*
+- [Canada 2026–2027 SR&ED Overhaul: C$6,000,000 Enhanced 35% Expenditure Limit & Restored Capital Equipment Math](https://labproof-site.745791315.workers.dev/guides/canada-sred-c6m-expenditure-limit-capital-equipment-2026-2027) — *Canada CRA SR&ED Reform • C$6,000,000 Limit*
+- [US Domestic R&D Immediate Expensing vs. Offshore 15-Year Amortization & the Form 6765 IRC §280C(c) Election](https://labproof-site.745791315.workers.dev/guides/us-section-174a-domestic-rd-expensing-vs-280c-election) — *US IRC §174A & §280C(c) • Form 6765 Strategy*
+- [Australia 43.5% R&DTI 30 April Deadline: Core vs. Supporting Activities & Why Late Registration Has Zero Appeal](https://labproof-site.745791315.workers.dev/guides/australia-rdti-30-april-deadline-advance-overseas-finding) — *Australia AusIndustry • 30 April Registration Cliff*
 
 ---
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/sitemap.xml

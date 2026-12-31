@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026–2027 Statutory Tax &amp; Policy Calculators &amp; Excel Audit Templates (US • UK • CA • AU)</title>
+<meta name="description" content="Free, open-source, 100% browser-local statutory calculators, 3-tab formula Excel/Google Sheets audit workbooks (.xlsx), 2027 official tax-form mappers, and 42 statutory guides across the US, UK, Canada, and Australia. Zero login, zero email gate.">
+<link rel="canonical" href="https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/">
+<meta property="og:title" content="2026–2027 Open-Source Statutory Tax &amp; Policy Audit Suite (US • UK • CA • AU)">
+<meta property="og:description" content="7 live browser-local statutory cliff calculators + 7 formula .XLSX audit workbooks + 42 statutory deep-dive guides. Zero login, hospital &amp; corporate firewall friendly.">
+<meta property="og:url" content="https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebSite", "name": "2026\u20132027 Statutory Tax & Policy Audit Templates & Calculators (US \u2022 UK \u2022 CA \u2022 AU)", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/", "description": "Free, open-source, 100% browser-local tax & statutory cliff calculators, 3-tab Excel workbooks (.xlsx), and 42 statutory audit guides across the US, UK, Canada, and Australia."}, {"@context": "https://schema.org", "@type": "ItemList", "name": "2026\u20132027 Open-Source Statutory Calculators", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "REPS & STR Vault \u2014 Free STR Loophole (100-Hour & Cleaner Outrank) + Bonus Depreciation W-2 Tax Calculator", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-str-loophole-100-hour-reps-calculator.html"}, {"@type": "ListItem", "position": 2, "name": "CorpVault S-Corp \u2014 Free S-Corp Augusta Rule (14-Day \u00a7280A) & Accountable Plan Tax-Free Cash Calculator", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html"}, {"@type": "ListItem", "position": 3, "name": "TrueStub \u2014 Free 2026/27 'No Tax on Overtime' Refund & Shift-Differential Paycheck Audit Calculator", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html"}, {"@type": "ListItem", "position": 4, "name": "PSLF Vault \u2014 Free 2027 PSLF Buyback & RAP vs. IBR Calculator (100% Local, No Login)", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html"}, {"@type": "ListItem", "position": 5, "name": "GiftVault UK \u2014 Free April 2027 UK Pension 40% IHT & Form IHT403 Surplus Income Calculator", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/uk-april-2027-pension-iht403-section-21-calculator.html"}, {"@type": "ListItem", "position": 6, "name": "HolidayShield \u2014 Free ATO PCG 2026/3 Holiday Home Risk & CRA s.67.7 STR Disallowance Calculator", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html"}, {"@type": "ListItem", "position": 7, "name": "LabProof R&D \u2014 Free 4-Country R&D Tax Credit Cash Calculator (US 6765, UK ERIS, CA SR&ED, AU R&DTI)", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html"}]}]</script>
+<style>
+  :root {
+    --bg: #060c18;
+    --panel: #0e172a;
+    --panel2: #13203a;
+    --border: rgba(148, 163, 184, 0.20);
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #34d399;
+    --sky: #38bdf8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", Segoe UI, Roboto, sans-serif;
+    background: radial-gradient(circle at 85% 0%, #112645 0%, var(--bg) 52%);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+  header {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(6, 12, 24, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; gap: 14px; flex-wrap: wrap; }
+  .nav-brand { font-weight: 900; font-size: 1.05rem; color: #fff; text-decoration: none !important; }
+  .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; font-size: 0.90rem; font-weight: 650; }
+  .nav-links a { color: #cbd5e1; }
+  .nav-links a:hover { color: #fff; text-decoration: none; }
+  .hero { padding: 48px 0 28px; text-align: center; }
+  .pill {
+    display: inline-block; padding: 6px 14px; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+    background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.38);
+    margin-bottom: 14px;
+  }
+  .hero h1 { font-size: clamp(1.95rem, 3.8vw, 3.05rem); line-height: 1.12; margin: 0 auto 14px; max-width: 960px; font-weight: 900; }
+  .hero p { color: #cbd5e1; max-width: 820px; margin: 0 auto 22px; font-size: 1.03rem; }
+  .tab-bar {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    margin: 18px 0 16px;
+  }
+  .tab-btn {
+    background: var(--panel); color: #cbd5e1; border: 1px solid var(--border);
+    padding: 10px 16px; border-radius: 999px; font-size: 0.87rem; font-weight: 750;
+    cursor: pointer; transition: all .15s;
+  }
+  .tab-btn:hover { border-color: var(--sky); color: #fff; }
+  .tab-btn.active {
+    background: linear-gradient(135deg, #34d399, #10b981);
+    color: #031c14; border-color: transparent; font-weight: 850;
+  }
+  .stage-box {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 24px; padding: 20px; box-shadow: 0 24px 70px rgba(0,0,0,0.45);
+  }
+  .stage-bar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+  }
+  .stage-links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .s-btn {
+    display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px;
+    font-size: 0.82rem; font-weight: 750; background: rgba(255,255,255,0.06);
+    color: #e2e8f0 !important; border: 1px solid var(--border); text-decoration: none !important;
+  }
+  .s-btn:hover { border-color: var(--accent); color: #fff !important; }
+  .s-btn-primary { background: var(--accent); color: #031c14 !important; border-color: transparent; font-weight: 850; }
+  iframe#calc_frame { width: 100%; min-height: 610px; border: 0; border-radius: 16px; background: transparent; }
+  .sec-head { margin: 54px 0 22px; }
+  .sec-head h2 { font-size: clamp(1.55rem, 2.8vw, 2.15rem); margin: 0 0 8px; font-weight: 900; }
+  .sec-head p { margin: 0; color: var(--muted); }
+  .suite-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 20px; }
+  .suite-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 20px; padding: 24px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+  }
+  .suite-badge {
+    display: inline-block; font-size: 0.72rem; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--sky); margin-bottom: 6px;
+  }
+  .suite-card h3 { margin: 0 0 6px; font-size: 1.28rem; }
+  .suite-card h3 a { color: #fff; }
+  .suite-scope { margin: 0 0 10px; font-size: 0.83rem; font-weight: 700; color: var(--accent); }
+  .suite-desc { margin: 0; font-size: 0.91rem; color: #cbd5e1; }
+  .suite-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .guide-drawer {
+    background: rgba(255,255,255,0.03); border: 1px solid var(--border);
+    border-radius: 12px; padding: 10px 14px; font-size: 0.85rem;
+  }
+  .guide-drawer summary { cursor: pointer; font-weight: 750; color: #e2e8f0; }
+  .guide-drawer ul { margin: 10px 0 0; padding-left: 18px; }
+  .guide-drawer li { margin-bottom: 6px; }
+  .research-group {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 20px;
+    padding: 24px; margin-bottom: 18px;
+  }
+  .rg-head { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; margin-bottom: 12px; }
+  .rg-head h3 { margin: 4px 0 0; font-size: 1.15rem; }
+  .rg-list { margin: 0; padding-left: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 8px 24px; }
+  .rg-list li { font-size: 0.91rem; color: #cbd5e1; }
+  footer { margin-top: 60px; padding: 34px 0 56px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="nav-brand" href="./index.html">2026–2027 Statutory Tax &amp; Policy Audit Suite</a>
+  <div class="nav-links">
+    <a href="#interactive-calculators">7 Live Calculators</a>
+    <a href="#toolkits">Excel (.XLSX) &amp; Checklists</a>
+    <a href="#statutory-research-index">42 Statutory Guides</a>
+    <a href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates" target="_blank" rel="noopener">GitHub Repo (MIT) &nearr;</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <section class="hero" id="interactive-calculators">
+    <div class="pill">MIT Open-Source &bull; 100% Browser-Local &bull; Zero Login &bull; Zero Email Wall</div>
+    <h1>2026–2027 Statutory Cliff Calculators, Formula Excel Workbooks &amp; Official Tax-Form Mappers</h1>
+    <p>Stress-test real statutory cliffs across the <strong>United States, United Kingdom, Canada, and Australia</strong> privately on your own device—hospital, university, and CPA firewall friendly.</p>
+
+    <div class="tab-bar" role="tablist">
+      <button type="button" class="tab-btn active" data-key="REPSVault" data-src="./calculators/us-str-loophole-100-hour-reps-calculator.html?embed=1" data-full="./calculators/us-str-loophole-100-hour-reps-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/06_US_STR_100h_Cleaner_Outrank_REPS_Section469_Log.xlsx" data-site="https://repsvault-site.745791315.workers.dev" data-brand="REPS &amp; STR Vault" data-scope="IRC §469 • 100h STR Loophole • Cleaner Outrank • 750h REPS • Form 3115">US STR &amp; REPS (§469)</button><button type="button" class="tab-btn " data-key="CorpVault" data-src="./calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html?embed=1" data-full="./calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/05_US_SCorp_Augusta_Rule_280Ag_Accountable_Plan.xlsx" data-site="https://corpvault-site.745791315.workers.dev" data-brand="CorpVault S-Corp" data-scope="IRC §280A(g) 14-Day Augusta Rule • IRC §62(c) Accountable Plan • 2026 Split Mileage">US S-Corp (§280A(g))</button><button type="button" class="tab-btn " data-key="TrueStub" data-src="./calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html?embed=1" data-full="./calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/07_US_W2_Code_TT_Overtime_FLSA_Shift_Paystub_Audit.xlsx" data-site="https://truestub-site.745791315.workers.dev" data-brand="TrueStub" data-scope="IRC §225 • W-2 Box 12 Code TT • Schedule 1-A • FLSA 29 CFR §778.207 Shift Differential">US Overtime (W-2 TT)</button><button type="button" class="tab-btn " data-key="PSLFVault" data-src="./calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html?embed=1" data-full="./calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/01_US_PSLF_Buyback_2027_RAP_IBR_Model.xlsx" data-site="https://pslfvault-site.745791315.workers.dev" data-brand="PSLF Vault" data-scope="120-Payment Matrix • PSLF Buyback 90-Day Rule • 2027 OBBBA RAP vs. New IBR Cap">US PSLF 120 &amp; RAP</button><button type="button" class="tab-btn " data-key="GiftVault" data-src="./calculators/uk-april-2027-pension-iht403-section-21-calculator.html?embed=1" data-full="./calculators/uk-april-2027-pension-iht403-section-21-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/04_UK_HMRC_IHT403_Page8_Apr2027_Pension_IHT_Model.xlsx" data-site="https://giftvault-site.745791315.workers.dev" data-brand="GiftVault UK" data-scope="6 April 2027 SIPP 40% IHT • £2M RNRB 60% Taper • IHTA 1984 s.21 Form IHT403 Page 8">UK 2027 Pension IHT</button><button type="button" class="tab-btn " data-key="HolidayShield" data-src="./calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html?embed=1" data-full="./calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/03_AU_ATO_PCG2026_CA_CRA_s67_7_Holiday_Home_Audit.xlsx" data-site="https://holidayshield-site.745791315.workers.dev" data-brand="HolidayShield" data-scope="ATO TR 2026/1 &amp; PCG 2026/3 Red Zone • Canada CRA Form T776 s.67.7 Permit Ban">AU &amp; CA Holiday Lets</button><button type="button" class="tab-btn " data-key="LabProofRD" data-src="./calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html?embed=1" data-full="./calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html" data-wb="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx" data-site="https://labproof-site.745791315.workers.dev" data-brand="LabProof R&amp;D" data-scope="US Form 6765 Sec. G • UK HMRC ERIS 27% &amp; AIF • CA SR&amp;ED C$6M • AU 43.5% R&amp;DTI">4-Country R&amp;D Credit</button>
+    </div>
+
+    <div class="stage-box">
+      <div class="stage-bar">
+        <div style="text-align:left;">
+          <strong id="st_brand" style="color:#fff;font-size:1.05rem;">REPS &amp; STR Vault</strong>
+          <span id="st_scope" style="display:block;font-size:0.82rem;color:var(--muted);">IRC §469 • 100h STR Loophole • Cleaner Outrank • 750h REPS • Form 3115</span>
+        </div>
+        <div class="stage-links">
+          <a id="st_full" class="s-btn" href="./calculators/us-str-loophole-100-hour-reps-calculator.html">Standalone Page</a>
+          <a id="st_wb" class="s-btn s-btn-primary" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/06_US_STR_100h_Cleaner_Outrank_REPS_Section469_Log.xlsx">⬇ Free 3-Tab .XLSX</a>
+          <a id="st_formmap" class="s-btn" href="https://repsvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Official Form Map &nearr;</a>
+          <a id="st_suite" class="s-btn" href="https://repsvault-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Print / CPA Share Suite &nearr;</a>
+        </div>
+      </div>
+      <iframe id="calc_frame" src="./calculators/us-str-loophole-100-hour-reps-calculator.html?embed=1" title="Interactive Statutory Calculator"></iframe>
+    </div>
+  </section>
+
+  <section id="toolkits">
+    <div class="sec-head">
+      <h2>7 Jurisdiction-Specific Audit Toolkits (.XLSX + Checklists + Form Mappers)</h2>
+      <p>Every `.xlsx` workbook uses transparent native Excel / Google Sheets / Apple Numbers formulas (`IF`, `MIN`, `MAX`, `SUMIF`, `COUNTIF`) with zero macros.</p>
+    </div>
+    <div class="suite-grid">
+      
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">US Real Estate &amp; Airbnb Tax</div>
+            <h3><a href="./calculators/us-str-loophole-100-hour-reps-calculator.html">REPS &amp; STR Vault</a></h3>
+            <p class="suite-scope">IRC §469 • 100h STR Loophole • Cleaner Outrank • 750h REPS • Form 3115</p>
+            <p class="suite-desc">Built for US short-term rental hosts, physicians, and high-W-2 professionals protecting 100% bonus depreciation with contemporaneous SHA-256 logs, Cleaner Outranking Radar, and Big-4 CPA packets.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/us-str-loophole-100-hour-reps-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/06_US_STR_100h_Cleaner_Outrank_REPS_Section469_Log.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://repsvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://repsvault-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (REPS &amp; STR Vault)</summary>
+              <ul><li><a href="https://repsvault-site.745791315.workers.dev/guides/str-loophole-100-hour-cleaner-outrank-trap" target="_blank" rel="noopener">The 100-Hour STR Loophole Cleaner Trap: How One Turnover Cleaner Freezes Your $60K W-2 Tax Refund</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/7-day-average-stay-rule-spouse-hours-str-vs-reps" target="_blank" rel="noopener">7.0-Day Average Guest Stay Math &amp; Spouse Hour Rules: 100-Hour STR Loophole vs. 750-Hour REPS</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/tax-court-disallowed-investor-hours-section-469" target="_blank" rel="noopener">What U.S. Tax Court Strips Out of §469 Time Logs: Disallowed &#x27;Investor Hours&#x27; vs. Operational Proof</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/form-3115-dcn-7-missed-str-cost-segregation-bonus-depreciation" target="_blank" rel="noopener">Missed Cost Segregation on a 2023–2025 Short-Term Rental? How Form 3115 (DCN 7) Unlocks Catch-Up §481(a) Deductions</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/section-1245-1250-depreciation-recapture-selling-str-form-4797" target="_blank" rel="noopener">Selling a Cost-Segregated Rental: Form 4797 Recapture (§1245 vs. §1250) &amp; Unlocking Suspended Passive Losses</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/reg-1-469-9g-grouping-election-reps-multiple-rentals" target="_blank" rel="noopener">750-Hour REPS Disaster Alert: Why Forgetting the Reg. §1.469-9(g) Grouping Election Keeps Your Rentals Passive!</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">US S-Corporation Tax</div>
+            <h3><a href="./calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html">CorpVault S-Corp</a></h3>
+            <p class="suite-scope">IRC §280A(g) 14-Day Augusta Rule • IRC §62(c) Accountable Plan • 2026 Split Mileage</p>
+            <p class="suite-desc">Built for US S-Corp owners, private-practice doctors/dentists, realtors, and CPAs. Run Sinopoli-proof 14-day Augusta Rule board meetings, Accountable Plan home-office reimbursements, and 2026 mileage logs—100% offline with zero bank logins.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/05_US_SCorp_Augusta_Rule_280Ag_Accountable_Plan.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://corpvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://corpvault-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (CorpVault S-Corp)</summary>
+              <ul><li><a href="https://corpvault-site.745791315.workers.dev/guides/sinopoli-v-commissioner-augusta-rule-14-day-cliff" target="_blank" rel="noopener">Sinopoli v. Commissioner Explained: How to Make Your S-Corp 14-Day Augusta Rule Deduction Audit-Proof</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/s-corp-accountable-plan-home-office-irc-62c" target="_blank" rel="noopener">S-Corp Accountable Plan Home-Office Guide (IRC §62(c)): Actual Expense Math, 60-Day Rule &amp; No Double-Dipping</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/heavy-suv-6000-lb-gvwr-section-280f-mileage-log" target="_blank" rel="noopener">6,000+ lb Heavy SUV Bonus Depreciation &amp; the &gt;50.0% IRC §280F Business-Use Recapture Cliff</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/2026-irs-mid-year-mileage-rate-split-s-corp-accountable-plan" target="_blank" rel="noopener">2026 IRS Mid-Year Mileage Rate Split ($0.725 vs. $0.760/mi) &amp; S-Corp Year-End Accountable Plan Cutoff</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/dual-w2-plus-s-corp-social-security-fica-overpayment-trap" target="_blank" rel="noopener">The Dual W-2 + Side S-Corp FICA Trap: Why Excess Employer 6.2% Social Security Tax Is Permanently Lost</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/augusta-rule-14-day-board-minutes-invoice-template-1120s" target="_blank" rel="noopener">S-Corp Augusta Rule Board Minutes &amp; Rental Invoice Template (+ Why Issuing Yourself a 1099-MISC Triggers an IRS Notice)</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">US Overtime Tax &amp; Pay Audit</div>
+            <h3><a href="./calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html">TrueStub</a></h3>
+            <p class="suite-scope">IRC §225 • W-2 Box 12 Code TT • Schedule 1-A • FLSA 29 CFR §778.207 Shift Differential</p>
+            <p class="suite-desc">Verify your 2025–2028 IRS Schedule 1-A overtime deduction (up to $12,500 / $25,000), cross-check W-2 Box 12 Code TT, and catch shorted hospital or union shift paychecks 100% offline.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/07_US_W2_Code_TT_Overtime_FLSA_Shift_Paystub_Audit.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://truestub-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://truestub-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (TrueStub)</summary>
+              <ul><li><a href="https://truestub-site.745791315.workers.dev/guides/no-tax-on-overtime-w2-box-12-code-tt-schedule-1a" target="_blank" rel="noopener">2026–2027 &#x27;No Tax on Overtime&#x27; Explained: Why Only the FLSA 0.5× Premium (W-2 Code TT) Is Deductible</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/nurse-night-shift-differential-flsa-weighted-overtime" target="_blank" rel="noopener">29 CFR §778.207 Nurse &amp; Shift-Worker Overtime Audit: Did Payroll Leave Your Night Differential Out of 1.5×?</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/auto-deducted-30-minute-meal-breaks-kronos-rounding" target="_blank" rel="noopener">Interrupted 30-Minute Auto-Deducted Meal Breaks &amp; 15-Minute Timeclock Rounding: Hidden Overtime Audit</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/january-2027-w2-box-12-code-tt-mismatch-final-paystub-audit" target="_blank" rel="noopener">January 2027 W-2 Box 12 Code TT Mismatch Guide: What to Do If Your Employer Under-Reported Your Overtime Deduction</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/married-filing-separately-mfs-zero-overtime-deduction-magi-phaseout" target="_blank" rel="noopener">Married Nurses &amp; PSLF Couples Beware: Why Married Filing Separately Gets $0 Overtime Deduction (+ MAGI Phase-Out Table)</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/california-daily-overtime-double-time-vs-federal-flsa-code-tt" target="_blank" rel="noopener">California 12-Hour Nurse Shifts &amp; Union Daily Overtime vs. Federal FLSA &gt;40-Hour Rule on W-2 Code TT</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">US Federal Student Loans</div>
+            <h3><a href="./calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html">PSLF Vault</a></h3>
+            <p class="suite-scope">120-Payment Matrix • PSLF Buyback 90-Day Rule • 2027 OBBBA RAP vs. New IBR Cap</p>
+            <p class="suite-desc">Built for US nurses, doctors, teachers, and 501(c)(3) public servants protecting $50K–$350K+ in federal PSLF forgiveness. Reclaim SAVE forbearance months with verbatim Buyback wording and compare 2027 RAP vs. IBR—100% offline with zero FSA ID logins.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/01_US_PSLF_Buyback_2027_RAP_IBR_Model.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://pslfvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://pslfvault-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (PSLF Vault)</summary>
+              <ul><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-buyback-verbatim-wording-90-day-rule" target="_blank" rel="noopener">Exact Verbatim PSLF Buyback Wording, SAVE Forbearance Eligibility &amp; the 90-Day Payment Rule (2026–2027)</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/2027-obbba-rap-vs-ibr-pslf-comparison" target="_blank" rel="noopener">2027 OBBBA Repayment Assistance Plan (RAP) vs. New &amp; Old IBR: PSLF Payment Math Compared</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-married-filing-separately-vs-jointly" target="_blank" rel="noopener">PSLF Married Filing Separately (MFS) vs. Jointly (MFJ): Isolating Spouse AGI Under IBR &amp; RAP</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-10-year-standard-cap-new-ibr-vs-rap-high-income" target="_blank" rel="noopener">The 10-Year Standard Cap Trap: Why High-Income Doctors &amp; Nurses Pay Thousands Less on New IBR Than 2027 RAP</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-w2-employer-ein-contracted-physician-group-trap" target="_blank" rel="noopener">PSLF Form W-2 Box b EIN Audit: Contracted Hospital Staffing Groups, CA/TX Direct-Hire Exceptions &amp; Month-120 ECF Rules</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/mohela-edfinancial-platform-transition-missing-pslf-months" target="_blank" rel="noopener">Recovering Missing PSLF Months After MOHELA &amp; StudentAid.gov Platform Migrations (+ Copyable Reconsideration Note)</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">United Kingdom HMRC IHT</div>
+            <h3><a href="./calculators/uk-april-2027-pension-iht403-section-21-calculator.html">GiftVault UK</a></h3>
+            <p class="suite-scope">6 April 2027 SIPP 40% IHT • £2M RNRB 60% Taper • IHTA 1984 s.21 Form IHT403 Page 8</p>
+            <p class="suite-desc">Prepare for the 6 April 2027 pension IHT cliff. Document HMRC IHT403 Page 8 surplus-income gifts, 7-year PETs, and £3,000 annual allowances completely offline with solicitor-ready ISO A4 PDFs.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/uk-april-2027-pension-iht403-section-21-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/04_UK_HMRC_IHT403_Page8_Apr2027_Pension_IHT_Model.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://giftvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://giftvault-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (GiftVault UK)</summary>
+              <ul><li><a href="https://giftvault-site.745791315.workers.dev/guides/april-2027-uk-pension-sipp-40-percent-iht-trap" target="_blank" rel="noopener">6 April 2027 UK Pension IHT Rules: Unused SIPPs, the £2M RNRB Taper &amp; 67% Effective Double Tax</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/hmrc-form-iht403-section-21-surplus-income-guide" target="_blank" rel="noopener">HMRC Form IHT403 Page 8 (Boxes 20–22): How to Prove Unlimited Section 21 Gifts Out of Surplus Income</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/pcls-25-percent-lump-sum-capital-vs-income-iht403" target="_blank" rel="noopener">Why 25% Tax-Free Pension Cash (PCLS) &amp; 5% Bond Withdrawals Fail as &#x27;Income&#x27; on IHT403 (+ Letter Template)</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/uk-sipp-drawdown-vs-spv-director-loan-before-april-2027-iht" target="_blank" rel="noopener">Before 6 April 2027: Should UK Landlords &amp; Retirees Accelerate SIPP Drawdown or Spend SPV Director&#x27;s Loans First?</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/uk-7-year-pet-taper-relief-myth-325k-nrb-trap" target="_blank" rel="noopener">The UK 7-Year Inheritance Tax Taper Relief Myth: Why Gifts Under £325,000 Get ZERO Tax Discount on Death</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/grandparent-school-fees-junior-isa-sipp-section-21-iht" target="_blank" rel="noopener">Paying Grandchildren&#x27;s Private School Fees (+20% VAT) &amp; Junior ISAs/SIPPs Tax-Free Under Section 21</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">Australia &amp; Canada Short-Term Rentals</div>
+            <h3><a href="./calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html">HolidayShield</a></h3>
+            <p class="suite-scope">ATO TR 2026/1 &amp; PCG 2026/3 Red Zone • Canada CRA Form T776 s.67.7 Permit Ban</p>
+            <p class="suite-desc">Built for Australian holiday-home owners facing the 1 July 2026 ATO crackdown and Canadian Airbnb/VRBO hosts navigating strict CRA s.67.7 licensing rules. 100% on-device with zero bank logins.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/03_AU_ATO_PCG2026_CA_CRA_s67_7_Holiday_Home_Audit.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://holidayshield-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://holidayshield-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (HolidayShield)</summary>
+              <ul><li><a href="https://holidayshield-site.745791315.workers.dev/guides/ato-tr-2026-1-pcg-2026-3-holiday-home-zones" target="_blank" rel="noopener">ATO TR 2026/1 &amp; PCG 2026/3 Explained: How Blocking School Holidays Triggers Red-Zone Denial</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/cra-section-67-7-str-non-compliant-deduction-ban" target="_blank" rel="noopener">Canada CRA Section 67.7 STR Expense Disallowance: Permit Gaps, A × (B/C) Math &amp; Unlimited Reassessment</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/airbnb-gross-vs-net-payout-mates-rates-apportionment" target="_blank" rel="noopener">Airbnb Gross Earnings vs. Host Fees &amp; ATO PCG 2026/2 &#x27;Mates Rates&#x27; Family-Stay Cap Explained</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/australia-peak-summer-holiday-comp-screenshot-checklist-pcg-2026-3" target="_blank" rel="noopener">December–January Australian Summer Holiday Home Alert: Capture Live Local Comps Now to Pass ATO PCG 2026/3</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/canada-str-gst-hst-30000-threshold-sale-cgt-trap" target="_blank" rel="noopener">Canada Airbnb $30,000 GST/HST Registration &amp; the 15% Commercial Resale Tax Trap Explained</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/bc-ontario-str-principal-residence-license-dec-31-audit" target="_blank" rel="noopener">BC Provincial STR Registry &amp; Toronto/Vancouver License Audit: Year-End Proof to Protect Form T776 Deductions</a></li></ul>
+            </details>
+          </div>
+        </article>
+        <article class="suite-card">
+          <div>
+            <div class="suite-badge">US • UK • Canada • Australia R&amp;D</div>
+            <h3><a href="./calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html">LabProof R&amp;D</a></h3>
+            <p class="suite-scope">US Form 6765 Sec. G • UK HMRC ERIS 27% &amp; AIF • CA SR&amp;ED C$6M • AU 43.5% R&amp;DTI</p>
+            <p class="suite-desc">Built for engineering founders, robotics labs, CNC/hardware teams, and biotech SMEs across the US, UK, Canada, and Australia. Capture contemporaneous hypotheses, failed prototypes, and QRE receipts in 60 seconds—100% offline with SHA-256 chain seals.</p>
+          </div>
+          <div>
+            <div class="suite-actions">
+              <a class="s-btn s-btn-primary" href="./calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html">Interactive Calculator</a>
+              <a class="s-btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx">⬇ .XLSX Workbook</a>
+              <a class="s-btn" href="https://labproof-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+              <a class="s-btn" href="https://labproof-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+            </div>
+            <details class="guide-drawer">
+              <summary>Browse All 6 Statutory Deep-Dive Guides (LabProof R&amp;D)</summary>
+              <ul><li><a href="https://labproof-site.745791315.workers.dev/guides/irs-form-6765-section-g-2026-2027-guide" target="_blank" rel="noopener">IRS Form 6765 Section G (2026–2027): Business Component Reporting, $1.5M Exemption &amp; $500K QSB Payroll Offset</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/uk-hmrc-eris-27-percent-aif-compliance" target="_blank" rel="noopener">UK HMRC ERIS (27% Credit at 30% Intensity) vs. Merged RDEC &amp; Mandatory AIF Filing Guide</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/canada-sred-t661-word-limits-australia-rdti" target="_blank" rel="noopener">Canada CRA Form T661 (350/700/350 Word Caps) &amp; Australia 43.5% R&amp;DTI Contemporaneous Log Guide</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/canada-sred-c6m-expenditure-limit-capital-equipment-2026-2027" target="_blank" rel="noopener">Canada 2026–2027 SR&amp;ED Overhaul: C$6,000,000 Enhanced 35% Expenditure Limit &amp; Restored Capital Equipment Math</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/us-section-174a-domestic-rd-expensing-vs-280c-election" target="_blank" rel="noopener">US Domestic R&amp;D Immediate Expensing vs. Offshore 15-Year Amortization &amp; the Form 6765 IRC §280C(c) Election</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/australia-rdti-30-april-deadline-advance-overseas-finding" target="_blank" rel="noopener">Australia 43.5% R&amp;DTI 30 April Deadline: Core vs. Supporting Activities &amp; Why Late Registration Has Zero Appeal</a></li></ul>
+            </details>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <section id="statutory-research-index">
+    <div class="sec-head">
+      <h2>Complete 2026–2027 Statutory Deep-Dive Library (42 Worked-Example Guides)</h2>
+      <p>Direct statutory citations, Tax Court &amp; tribunal precedents, worked dollar/pound tables, and copy-paste elections, board minutes, and reconsideration letters.</p>
+    </div>
+    
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">US Real Estate &amp; Airbnb Tax</span>
+              <h3>REPS &amp; STR Vault — IRC §469 • 100h STR Loophole • Cleaner Outrank • 750h REPS • Form 3115</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/us-str-loophole-100-hour-reps-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://repsvault-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://repsvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://repsvault-site.745791315.workers.dev/guides/str-loophole-100-hour-cleaner-outrank-trap" target="_blank" rel="noopener">The 100-Hour STR Loophole Cleaner Trap: How One Turnover Cleaner Freezes Your $60K W-2 Tax Refund</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/7-day-average-stay-rule-spouse-hours-str-vs-reps" target="_blank" rel="noopener">7.0-Day Average Guest Stay Math &amp; Spouse Hour Rules: 100-Hour STR Loophole vs. 750-Hour REPS</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/tax-court-disallowed-investor-hours-section-469" target="_blank" rel="noopener">What U.S. Tax Court Strips Out of §469 Time Logs: Disallowed &#x27;Investor Hours&#x27; vs. Operational Proof</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/form-3115-dcn-7-missed-str-cost-segregation-bonus-depreciation" target="_blank" rel="noopener">Missed Cost Segregation on a 2023–2025 Short-Term Rental? How Form 3115 (DCN 7) Unlocks Catch-Up §481(a) Deductions</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/section-1245-1250-depreciation-recapture-selling-str-form-4797" target="_blank" rel="noopener">Selling a Cost-Segregated Rental: Form 4797 Recapture (§1245 vs. §1250) &amp; Unlocking Suspended Passive Losses</a></li><li><a href="https://repsvault-site.745791315.workers.dev/guides/reg-1-469-9g-grouping-election-reps-multiple-rentals" target="_blank" rel="noopener">750-Hour REPS Disaster Alert: Why Forgetting the Reg. §1.469-9(g) Grouping Election Keeps Your Rentals Passive!</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">US S-Corporation Tax</span>
+              <h3>CorpVault S-Corp — IRC §280A(g) 14-Day Augusta Rule • IRC §62(c) Accountable Plan • 2026 Split Mileage</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/us-s-corp-augusta-rule-accountable-plan-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://corpvault-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://corpvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://corpvault-site.745791315.workers.dev/guides/sinopoli-v-commissioner-augusta-rule-14-day-cliff" target="_blank" rel="noopener">Sinopoli v. Commissioner Explained: How to Make Your S-Corp 14-Day Augusta Rule Deduction Audit-Proof</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/s-corp-accountable-plan-home-office-irc-62c" target="_blank" rel="noopener">S-Corp Accountable Plan Home-Office Guide (IRC §62(c)): Actual Expense Math, 60-Day Rule &amp; No Double-Dipping</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/heavy-suv-6000-lb-gvwr-section-280f-mileage-log" target="_blank" rel="noopener">6,000+ lb Heavy SUV Bonus Depreciation &amp; the &gt;50.0% IRC §280F Business-Use Recapture Cliff</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/2026-irs-mid-year-mileage-rate-split-s-corp-accountable-plan" target="_blank" rel="noopener">2026 IRS Mid-Year Mileage Rate Split ($0.725 vs. $0.760/mi) &amp; S-Corp Year-End Accountable Plan Cutoff</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/dual-w2-plus-s-corp-social-security-fica-overpayment-trap" target="_blank" rel="noopener">The Dual W-2 + Side S-Corp FICA Trap: Why Excess Employer 6.2% Social Security Tax Is Permanently Lost</a></li><li><a href="https://corpvault-site.745791315.workers.dev/guides/augusta-rule-14-day-board-minutes-invoice-template-1120s" target="_blank" rel="noopener">S-Corp Augusta Rule Board Minutes &amp; Rental Invoice Template (+ Why Issuing Yourself a 1099-MISC Triggers an IRS Notice)</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">US Overtime Tax &amp; Pay Audit</span>
+              <h3>TrueStub — IRC §225 • W-2 Box 12 Code TT • Schedule 1-A • FLSA 29 CFR §778.207 Shift Differential</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/us-w2-code-tt-overtime-nurse-shift-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://truestub-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://truestub-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://truestub-site.745791315.workers.dev/guides/no-tax-on-overtime-w2-box-12-code-tt-schedule-1a" target="_blank" rel="noopener">2026–2027 &#x27;No Tax on Overtime&#x27; Explained: Why Only the FLSA 0.5× Premium (W-2 Code TT) Is Deductible</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/nurse-night-shift-differential-flsa-weighted-overtime" target="_blank" rel="noopener">29 CFR §778.207 Nurse &amp; Shift-Worker Overtime Audit: Did Payroll Leave Your Night Differential Out of 1.5×?</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/auto-deducted-30-minute-meal-breaks-kronos-rounding" target="_blank" rel="noopener">Interrupted 30-Minute Auto-Deducted Meal Breaks &amp; 15-Minute Timeclock Rounding: Hidden Overtime Audit</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/january-2027-w2-box-12-code-tt-mismatch-final-paystub-audit" target="_blank" rel="noopener">January 2027 W-2 Box 12 Code TT Mismatch Guide: What to Do If Your Employer Under-Reported Your Overtime Deduction</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/married-filing-separately-mfs-zero-overtime-deduction-magi-phaseout" target="_blank" rel="noopener">Married Nurses &amp; PSLF Couples Beware: Why Married Filing Separately Gets $0 Overtime Deduction (+ MAGI Phase-Out Table)</a></li><li><a href="https://truestub-site.745791315.workers.dev/guides/california-daily-overtime-double-time-vs-federal-flsa-code-tt" target="_blank" rel="noopener">California 12-Hour Nurse Shifts &amp; Union Daily Overtime vs. Federal FLSA &gt;40-Hour Rule on W-2 Code TT</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">US Federal Student Loans</span>
+              <h3>PSLF Vault — 120-Payment Matrix • PSLF Buyback 90-Day Rule • 2027 OBBBA RAP vs. New IBR Cap</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/us-pslf-buyback-2027-rap-vs-ibr-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://pslfvault-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://pslfvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-buyback-verbatim-wording-90-day-rule" target="_blank" rel="noopener">Exact Verbatim PSLF Buyback Wording, SAVE Forbearance Eligibility &amp; the 90-Day Payment Rule (2026–2027)</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/2027-obbba-rap-vs-ibr-pslf-comparison" target="_blank" rel="noopener">2027 OBBBA Repayment Assistance Plan (RAP) vs. New &amp; Old IBR: PSLF Payment Math Compared</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-married-filing-separately-vs-jointly" target="_blank" rel="noopener">PSLF Married Filing Separately (MFS) vs. Jointly (MFJ): Isolating Spouse AGI Under IBR &amp; RAP</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-10-year-standard-cap-new-ibr-vs-rap-high-income" target="_blank" rel="noopener">The 10-Year Standard Cap Trap: Why High-Income Doctors &amp; Nurses Pay Thousands Less on New IBR Than 2027 RAP</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/pslf-w2-employer-ein-contracted-physician-group-trap" target="_blank" rel="noopener">PSLF Form W-2 Box b EIN Audit: Contracted Hospital Staffing Groups, CA/TX Direct-Hire Exceptions &amp; Month-120 ECF Rules</a></li><li><a href="https://pslfvault-site.745791315.workers.dev/guides/mohela-edfinancial-platform-transition-missing-pslf-months" target="_blank" rel="noopener">Recovering Missing PSLF Months After MOHELA &amp; StudentAid.gov Platform Migrations (+ Copyable Reconsideration Note)</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">United Kingdom HMRC IHT</span>
+              <h3>GiftVault UK — 6 April 2027 SIPP 40% IHT • £2M RNRB 60% Taper • IHTA 1984 s.21 Form IHT403 Page 8</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/uk-april-2027-pension-iht403-section-21-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://giftvault-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://giftvault-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://giftvault-site.745791315.workers.dev/guides/april-2027-uk-pension-sipp-40-percent-iht-trap" target="_blank" rel="noopener">6 April 2027 UK Pension IHT Rules: Unused SIPPs, the £2M RNRB Taper &amp; 67% Effective Double Tax</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/hmrc-form-iht403-section-21-surplus-income-guide" target="_blank" rel="noopener">HMRC Form IHT403 Page 8 (Boxes 20–22): How to Prove Unlimited Section 21 Gifts Out of Surplus Income</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/pcls-25-percent-lump-sum-capital-vs-income-iht403" target="_blank" rel="noopener">Why 25% Tax-Free Pension Cash (PCLS) &amp; 5% Bond Withdrawals Fail as &#x27;Income&#x27; on IHT403 (+ Letter Template)</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/uk-sipp-drawdown-vs-spv-director-loan-before-april-2027-iht" target="_blank" rel="noopener">Before 6 April 2027: Should UK Landlords &amp; Retirees Accelerate SIPP Drawdown or Spend SPV Director&#x27;s Loans First?</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/uk-7-year-pet-taper-relief-myth-325k-nrb-trap" target="_blank" rel="noopener">The UK 7-Year Inheritance Tax Taper Relief Myth: Why Gifts Under £325,000 Get ZERO Tax Discount on Death</a></li><li><a href="https://giftvault-site.745791315.workers.dev/guides/grandparent-school-fees-junior-isa-sipp-section-21-iht" target="_blank" rel="noopener">Paying Grandchildren&#x27;s Private School Fees (+20% VAT) &amp; Junior ISAs/SIPPs Tax-Free Under Section 21</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">Australia &amp; Canada Short-Term Rentals</span>
+              <h3>HolidayShield — ATO TR 2026/1 &amp; PCG 2026/3 Red Zone • Canada CRA Form T776 s.67.7 Permit Ban</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/australia-ato-pcg-2026-3-canada-cra-s67-7-str-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://holidayshield-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://holidayshield-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://holidayshield-site.745791315.workers.dev/guides/ato-tr-2026-1-pcg-2026-3-holiday-home-zones" target="_blank" rel="noopener">ATO TR 2026/1 &amp; PCG 2026/3 Explained: How Blocking School Holidays Triggers Red-Zone Denial</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/cra-section-67-7-str-non-compliant-deduction-ban" target="_blank" rel="noopener">Canada CRA Section 67.7 STR Expense Disallowance: Permit Gaps, A × (B/C) Math &amp; Unlimited Reassessment</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/airbnb-gross-vs-net-payout-mates-rates-apportionment" target="_blank" rel="noopener">Airbnb Gross Earnings vs. Host Fees &amp; ATO PCG 2026/2 &#x27;Mates Rates&#x27; Family-Stay Cap Explained</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/australia-peak-summer-holiday-comp-screenshot-checklist-pcg-2026-3" target="_blank" rel="noopener">December–January Australian Summer Holiday Home Alert: Capture Live Local Comps Now to Pass ATO PCG 2026/3</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/canada-str-gst-hst-30000-threshold-sale-cgt-trap" target="_blank" rel="noopener">Canada Airbnb $30,000 GST/HST Registration &amp; the 15% Commercial Resale Tax Trap Explained</a></li><li><a href="https://holidayshield-site.745791315.workers.dev/guides/bc-ontario-str-principal-residence-license-dec-31-audit" target="_blank" rel="noopener">BC Provincial STR Registry &amp; Toronto/Vancouver License Audit: Year-End Proof to Protect Form T776 Deductions</a></li></ul>
+        </div>
+        <div class="research-group">
+          <div class="rg-head">
+            <div>
+              <span class="suite-badge">US • UK • Canada • Australia R&amp;D</span>
+              <h3>LabProof R&amp;D — US Form 6765 Sec. G • UK HMRC ERIS 27% &amp; AIF • CA SR&amp;ED C$6M • AU 43.5% R&amp;DTI</h3>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a class="s-btn" href="./calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html">GitHub.io Calculator</a>
+              <a class="s-btn" href="https://labproof-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Web Suite &nearr;</a>
+              <a class="s-btn" href="https://labproof-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Form Map &nearr;</a>
+            </div>
+          </div>
+          <ul class="rg-list"><li><a href="https://labproof-site.745791315.workers.dev/guides/irs-form-6765-section-g-2026-2027-guide" target="_blank" rel="noopener">IRS Form 6765 Section G (2026–2027): Business Component Reporting, $1.5M Exemption &amp; $500K QSB Payroll Offset</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/uk-hmrc-eris-27-percent-aif-compliance" target="_blank" rel="noopener">UK HMRC ERIS (27% Credit at 30% Intensity) vs. Merged RDEC &amp; Mandatory AIF Filing Guide</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/canada-sred-t661-word-limits-australia-rdti" target="_blank" rel="noopener">Canada CRA Form T661 (350/700/350 Word Caps) &amp; Australia 43.5% R&amp;DTI Contemporaneous Log Guide</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/canada-sred-c6m-expenditure-limit-capital-equipment-2026-2027" target="_blank" rel="noopener">Canada 2026–2027 SR&amp;ED Overhaul: C$6,000,000 Enhanced 35% Expenditure Limit &amp; Restored Capital Equipment Math</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/us-section-174a-domestic-rd-expensing-vs-280c-election" target="_blank" rel="noopener">US Domestic R&amp;D Immediate Expensing vs. Offshore 15-Year Amortization &amp; the Form 6765 IRC §280C(c) Election</a></li><li><a href="https://labproof-site.745791315.workers.dev/guides/australia-rdti-30-april-deadline-advance-overseas-finding" target="_blank" rel="noopener">Australia 43.5% R&amp;DTI 30 April Deadline: Core vs. Supporting Activities &amp; Why Late Registration Has Zero Appeal</a></li></ul>
+        </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>100% Client-Side Privacy:</strong> Calculators on this GitHub Pages portal execute purely in your local browser with zero cookies, zero accounts, and zero financial data transmitted. Source code &amp; formula workbooks: <a href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates" target="_blank" rel="noopener">https://github.com/zuohao123/2026-2027-tax-policy-audit-templates</a>.</p>
+  <p><strong>Disclaimer:</strong> All calculators, spreadsheets, and statutory guides are educational record-keeping utilities and do not constitute tax, legal, accounting, financial, or probate advice. Always verify your facts with a licensed CPA, Enrolled Agent, Chartered Tax Adviser, Registered Tax Agent, or solicitor.</p>
+</div></footer>
+
+<script>
+(function(){
+  const frame = document.getElementById('calc_frame');
+  const brandEl = document.getElementById('st_brand');
+  const scopeEl = document.getElementById('st_scope');
+  const fullEl = document.getElementById('st_full');
+  const wbEl = document.getElementById('st_wb');
+  const mapEl = document.getElementById('st_formmap');
+  const suiteEl = document.getElementById('st_suite');
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      frame.src = btn.dataset.src;
+      brandEl.textContent = btn.dataset.brand;
+      scopeEl.textContent = btn.dataset.scope;
+      fullEl.href = btn.dataset.full;
+      wbEl.href = btn.dataset.wb;
+      mapEl.href = btn.dataset.site + '/tax-season-2027';
+      suiteEl.href = btn.dataset.site + '/calculator';
+    });
+  });
+  window.addEventListener('message', (e) => {
+    if(e.data && e.data.type === 'pv_calc_height' && e.data.h > 320){
+      frame.style.height = (e.data.h + 16) + 'px';
+    }
+  });
+})();
+</script>
+</body>
+</html>

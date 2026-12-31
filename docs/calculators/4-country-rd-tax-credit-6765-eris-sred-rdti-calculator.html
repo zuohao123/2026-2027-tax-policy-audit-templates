@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free 4-Country R&amp;D Tax Credit Cash Calculator (US 6765, UK ERIS, CA SR&amp;ED, AU R&amp;DTI) — Free Open-Source 2026–2027 Statutory Calculator</title>
+<meta name="description" content="Built for engineering founders, robotics labs, CNC/hardware teams, and biotech SMEs across the US, UK, Canada, and Australia. Capture contemporaneous hypotheses, failed prototypes, and QRE receipts in 60 seconds—100% offline with SHA-256 chain seals.">
+<link rel="canonical" href="https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html">
+<meta property="og:title" content="Free 4-Country R&amp;D Tax Credit Cash Calculator (US 6765, UK ERIS, CA SR&amp;ED, AU R&amp;DTI)">
+<meta property="og:description" content="Built for engineering founders, robotics labs, CNC/hardware teams, and biotech SMEs across the US, UK, Canada, and Australia. Capture contemporaneous hypotheses, failed prototypes, and QRE receipts in 60 seconds—100% offline with SHA-256 chain seals.">
+<meta property="og:url" content="https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html">
+<meta property="og:type" content="website">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free 4-Country R&D Tax Credit Cash Calculator (US 6765, UK ERIS, CA SR&ED, AU R&DTI) (Open-Source Browser Utility)", "url": "https://zuohao123.github.io/2026-2027-tax-policy-audit-templates/calculators/4-country-rd-tax-credit-6765-eris-sred-rdti-calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (100% Browser-Local)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Built for engineering founders, robotics labs, CNC/hardware teams, and biotech SMEs across the US, UK, Canada, and Australia. Capture contemporaneous hypotheses, failed prototypes, and QRE receipts in 60 seconds\u2014100% offline with SHA-256 chain seals."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do IRS, HMRC, CRA, and ATO auditors reject year-end R&D summaries?", "acceptedAnswer": {"@type": "Answer", "text": "Tax authorities require contemporaneous evidence showing technological uncertainty and systematic experimentation at the time work occurred, rather than retrospective consultant narratives written months later."}}, {"@type": "Question", "name": "Do failed hardware prototypes or CNC first-article scrap runs qualify for R&D tax credits?", "acceptedAnswer": {"@type": "Answer", "text": "Yes\u2014failed iterations and technical dead-ends are among the strongest proofs that technological uncertainty existed and could not be resolved by routine engineering."}}, {"@type": "Question", "name": "Does LabProof R&D upload our proprietary schematics or photos to any cloud server?", "acceptedAnswer": {"@type": "Answer", "text": "Never. All photos, OCR scans, and SHA-256 hash chains remain 100% local on your iPhone, iPad, and Mac (with optional private personal iCloud sync)."}}]}]</script>
+<style>
+:root { --bg: #080D15; --card: #121B2B; --accent: #FF8A4C; --accent2: #06B6D4; --text: #F8FAFC; --muted: #94A3B8; --border: rgba(255,255,255,0.11); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, sans-serif; background: radial-gradient(circle at 82% 0%, #06B6D424, transparent 42%), radial-gradient(circle at 14% 38%, #FF8A4C1A, transparent 46%), var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration: none; }
+.wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+header { position: sticky; top: 0; z-index: 40; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); background: rgba(6,10,16,0.78); border-bottom: 1px solid var(--border); }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.14rem; color: #fff; letter-spacing: -0.02em; }
+.brand img { width: 38px; height: 38px; border-radius: 9px; box-shadow: 0 4px 14px rgba(0,0,0,0.45); }
+.nav-links { display: flex; gap: 20px; align-items: center; font-size: 0.92rem; }
+.nav-links a { color: var(--muted); font-weight: 600; transition: color .15s; }
+.nav-links a:hover { color: #fff; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-weight: 750; font-size: 0.94rem; background: var(--accent); color: #061210; box-shadow: 0 8px 28px #FF8A4C44; transition: transform .15s, filter .15s; cursor: pointer; border: none; }
+.btn:hover { transform: translateY(-1px); filter: brightness(1.07); }
+.btn-ghost { background: rgba(255,255,255,0.08); color: #fff !important; border: 1px solid var(--border); box-shadow: none; }
+.hero { padding: 68px 0 48px; display: grid; grid-template-columns: 1.14fr 0.86fr; gap: 44px; align-items: center; }
+.pill { display: inline-block; padding: 7px 15px; border-radius: 999px; font-size: 0.76rem; font-weight: 750; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); background: rgba(255,255,255,0.06); border: 1px solid #FF8A4C48; margin-bottom: 18px; }
+h1 { font-size: clamp(2.2rem, 4.3vw, 3.55rem); font-weight: 900; line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 18px; }
+.lead { font-size: 1.10rem; color: #CBD5E1; margin-bottom: 26px; max-width: 580px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.stat { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 16px; padding: 14px 16px; }
+.stat strong { display: block; font-size: 1.32rem; font-weight: 900; color: var(--accent); }
+.stat span { font-size: 0.80rem; color: var(--muted); }
+.hero-visual { display: flex; justify-content: center; }
+.hero-visual img { width: 100%; max-width: 375px; border-radius: 28px; box-shadow: 0 32px 72px rgba(0,0,0,0.65); border: 1px solid rgba(255,255,255,0.13); }
+section { padding: 58px 0; }
+.sec-title { font-size: clamp(1.65rem, 3vw, 2.3rem); font-weight: 850; letter-spacing: -0.025em; margin-bottom: 10px; text-align: center; }
+.sec-sub { color: var(--muted); text-align: center; max-width: 660px; margin: 0 auto 36px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.022)); border: 1px solid var(--border); border-radius: 20px; padding: 26px; }
+.card h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
+.card p { font-size: 0.94rem; color: #CBD5E1; }
+/* Interactive Calculator Box */
+.calc-wrap { background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.025)); border: 1px solid #FF8A4C55; border-radius: 26px; padding: 34px; box-shadow: 0 24px 64px rgba(0,0,0,0.45); }
+.calc-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 34px; align-items: stretch; }
+.field { margin-bottom: 16px; }
+.field label { display: flex; justify-content: space-between; align-items: center; font-size: 0.90rem; color: #E2E8F0; margin-bottom: 7px; font-weight: 600; }
+.field label strong { color: var(--accent); font-size: 1.0rem; font-weight: 800; }
+input[type=range] { width: 100%; accent-color: #FF8A4C; cursor: pointer; height: 6px; }
+.sel { width: 100%; padding: 11px 14px; border-radius: 12px; background: rgba(6,10,18,0.85); color: #fff; border: 1px solid var(--border); font-size: 0.92rem; font-weight: 650; }
+.calc-results { background: rgba(5,9,16,0.72); border: 1px solid var(--border); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; }
+.res-badge { display: inline-block; padding: 7px 13px; border-radius: 999px; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 14px; text-align: center; }
+.res-badge.ok { background: rgba(52,211,153,0.16); color: #6EE7B7; border: 1px solid rgba(52,211,153,0.4); }
+.res-badge.warn { background: rgba(245,158,11,0.18); color: #FCD34D; border: 1px solid rgba(245,158,11,0.45); }
+.res-badge.danger { background: rgba(239,68,68,0.20); color: #FCA5A5; border: 1px solid rgba(239,68,68,0.5); }
+.res-big { margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+.res-lbl { display: block; font-size: 0.84rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; font-weight: 700; }
+.res-big strong { font-size: clamp(2.0rem, 3.3vw, 2.7rem); font-weight: 900; color: var(--accent); line-height: 1.15; }
+.res-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px dashed rgba(255,255,255,0.08); font-size: 0.90rem; color: #CBD5E1; }
+.res-row strong { color: #fff; font-weight: 750; text-align: right; }
+.calc-note { font-size: 0.80rem; color: var(--muted); margin: 14px 0 18px; line-height: 1.45; }
+.calc-ctas { display: flex; flex-wrap: wrap; gap: 10px; }
+.pdf-showcase { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 44px; align-items: center; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 28px; padding: 36px; }
+.pdf-showcase img { width: 100%; max-width: 360px; margin: 0 auto; display: block; border-radius: 20px; box-shadow: 0 24px 60px rgba(0,0,0,0.6); }
+.price-amt { font-size: 1.85rem; font-weight: 900; color: var(--accent); margin: 8px 0 12px; }
+.card.featured { border-color: #FF8A4C88; box-shadow: 0 14px 40px #FF8A4C1F; }
+.faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 14px; }
+.faq-item { background: rgba(255,255,255,0.035); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; }
+.faq-item h3 { font-size: 1.02rem; font-weight: 800; margin-bottom: 6px; color: #fff; }
+.faq-item p { font-size: 0.92rem; color: #CBD5E1; }
+/* Checklist Page */
+.chk-item { display: flex; gap: 16px; align-items: flex-start; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; margin-bottom: 12px; cursor: pointer; transition: border-color .15s; }
+.chk-item:hover { border-color: #FF8A4C66; }
+.chk-item input { width: 22px; height: 22px; margin-top: 3px; accent-color: #FF8A4C; flex-shrink: 0; cursor: pointer; }
+.chk-item h3 { font-size: 1.02rem; font-weight: 800; color: #fff; margin-bottom: 4px; }
+.chk-item p { font-size: 0.90rem; color: #CBD5E1; margin: 0; }
+/* Suite Strip */
+.suite { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
+.suite a { display: block; padding: 14px 16px; border-radius: 14px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); color: #E2E8F0; font-size: 0.85rem; transition: border-color .15s; }
+.suite a:hover { border-color: var(--accent); }
+.suite a strong { display: block; color: #fff; font-size: 0.93rem; margin-bottom: 2px; }
+footer { border-top: 1px solid var(--border); padding: 42px 0 58px; color: var(--muted); font-size: 0.85rem; }
+.foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 18px; }
+.legal-box { max-width: 860px; margin: 48px auto; background: rgba(255,255,255,0.035); border: 1px solid var(--border); border-radius: 22px; padding: 38px; }
+.legal-box h1 { font-size: 2.0rem; margin-bottom: 14px; }
+.legal-box h2 { font-size: 1.18rem; margin: 24px 0 10px; color: var(--accent); }
+.legal-box p, .legal-box li { color: #CBD5E1; margin-bottom: 10px; }
+.legal-box ul { padding-left: 20px; }
+@media (max-width: 880px) { .hero, .calc-grid, .pdf-showcase, .grid2, .grid3 { grid-template-columns: 1fr; } .nav-links a:not(.btn) { display: none; } .hero { padding-top: 36px; } .calc-wrap { padding: 20px; } }
+@media print {
+  body { background: #fff !important; color: #0F172A !important; }
+  header, footer, .no-print { display: none !important; }
+  .legal-box, .chk-item { background: #fff !important; border: 1px solid #CBD5E1 !important; color: #0F172A !important; box-shadow: none !important; break-inside: avoid; }
+  .chk-item h3, .legal-box h1 { color: #0F172A !important; }
+  .chk-item p, .legal-box p { color: #334155 !important; }
+}
+
+.slider-num-row { display: flex; align-items: center; gap: 10px; }
+.slider-num-row input[type=range] { flex: 1; min-width: 0; }
+.num-exact { width: 96px; padding: 6px 9px; border-radius: 9px; background: rgba(4,9,18,0.88); color: #F8FAFC; border: 1px solid rgba(255,255,255,0.16); font-size: 0.84rem; font-weight: 750; text-align: right; font-variant-numeric: tabular-nums; }
+.num-exact:focus { outline: none; border-color: var(--accent); }
+body.is-embed .standalone-only { display: none !important; }
+body.is-embed { background: transparent !important; }
+body.is-embed .calc-shell { padding: 0 !important; max-width: 100% !important; }
+.guide-list-mini { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 18px; }
+.guide-mini-card { display: block; padding: 18px; border-radius: 16px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); transition: border-color .15s; }
+.guide-mini-card:hover { border-color: var(--accent); }
+.guide-mini-card strong { display: block; color: #fff; font-size: 0.98rem; margin-bottom: 6px; line-height: 1.35; }
+.guide-mini-card span { display: block; color: #CBD5E1; font-size: 0.84rem; }
+</style>
+</head>
+<body>
+<header class="standalone-only"><div class="wrap nav">
+  <a class="brand" href="../index.html"><span>&larr; All 7 Statutory Tax &amp; Policy Calculators</span></a>
+  <div class="nav-links">
+    <a href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx">Download .XLSX</a>
+    <a href="https://labproof-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Official Form Map &nearr;</a>
+    <a href="https://labproof-site.745791315.workers.dev/checklist" target="_blank" rel="noopener">1-Page Checklist &nearr;</a>
+    <a href="https://labproof-site.745791315.workers.dev/guides" target="_blank" rel="noopener">All 6 Statutory Guides &nearr;</a>
+  </div>
+</div></header>
+
+<main class="wrap calc-shell" style="padding-top:28px;padding-bottom:36px;">
+  <div class="standalone-only" style="margin-bottom:22px;">
+    <div class="pill">US • UK • Canada • Australia &bull; 100% Browser-Local &bull; Zero Login</div>
+    <h1 style="font-size:clamp(1.75rem,3.1vw,2.45rem);margin-bottom:10px;">Free 4-Country R&amp;D Tax Credit Cash Calculator (US 6765, UK ERIS, CA SR&amp;ED, AU R&amp;DTI)</h1>
+    <p style="color:#CBD5E1;max-width:820px;">Built for engineering founders, robotics labs, CNC/hardware teams, and biotech SMEs across the US, UK, Canada, and Australia. Capture contemporaneous hypotheses, failed prototypes, and QRE receipts in 60 seconds—100% offline with SHA-256 chain seals.</p>
+    <div class="cta-row" style="margin-top:16px;margin-bottom:8px;">
+      <a class="btn" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx">⬇ Download 3-Tab Formula .XLSX</a>
+      <a class="btn btn-ghost" href="https://labproof-site.745791315.workers.dev/tax-season-2027" target="_blank" rel="noopener">2027 Tax-Form Line Mapper &nearr;</a>
+      <a class="btn btn-ghost" href="https://labproof-site.745791315.workers.dev/calculator" target="_blank" rel="noopener">Full Print/CPA Suite (LabProof R&amp;D) &nearr;</a>
+      <a class="btn btn-ghost" href="https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/blob/main/checklists/02_4country_rd_tax_credit_audit.md" target="_blank" rel="noopener">Markdown Checklist &nearr;</a>
+    </div>
+  </div>
+
+  <div class="calc-wrap">
+<div class="calc-grid">
+  <div class="calc-inputs">
+    <div class="field"><label>Tax Regime</label>
+      <select id="i_reg" class="sel">
+        <option value="US">🇺🇸 United States — IRS §41 &amp; Form 6765 (QSB Payroll Offset)</option>
+        <option value="UK">🇬🇧 United Kingdom — HMRC ERIS (27%) &amp; Merged RDEC (~16.2%)</option>
+        <option value="CA">🇨🇦 Canada — CRA SR&amp;ED Form T661 (35% CCPC + 55% Proxy)</option>
+        <option value="AU">🇦🇺 Australia — ATO &amp; AusIndustry R&amp;DTI (43.5% Refundable)</option>
+      </select>
+    </div>
+    <div class="field"><label>Direct R&amp;D Engineering Wages <strong><span class="cur">$</span><span id="v_w">160,000</span></strong></label><input type="range" id="i_w" min="20000" max="1200000" step="10000" value="160000"></div>
+    <div class="field"><label>Prototype Materials &amp; Lab Supplies <strong><span class="cur">$</span><span id="v_m">35,000</span></strong></label><input type="range" id="i_m" min="0" max="400000" step="5000" value="35000"></div>
+    <div class="field"><label>Domestic R&amp;D Contractors / Subs <strong><span class="cur">$</span><span id="v_c">40,000</span></strong></label><input type="range" id="i_c" min="0" max="500000" step="5000" value="40000"></div>
+    <div class="field"><label>Total Annual Company Spend (for Intensity) <strong><span class="cur">$</span><span id="v_tot">450,000</span></strong></label><input type="range" id="i_tot" min="100000" max="3000000" step="25000" value="450000"></div>
+  </div>
+  <div class="calc-results">
+    <div class="res-badge ok" id="r_rule">US IRS §41 ASC + Up to $500K QSB Payroll Offset</div>
+    <div class="res-big"><span class="res-lbl">Estimated Annual R&amp;D Credit / Cash Benefit</span><strong id="r_credit">$22,100</strong></div>
+    <div class="res-row"><span>Statutory Qualifying R&amp;D Spend (QRE)</span><strong id="r_qre">$221,000</strong></div>
+    <div class="res-row"><span>Contractor / Proxy Statutory Adjustment</span><strong id="r_adj">65% US Sub Cap Applied</strong></div>
+    <div class="res-row"><span>Mandatory Compliance Gate</span><strong id="r_gate" style="color:var(--accent)">Form 6765 Sec. G Exempt (&lt;$1.5M QRE)</strong></div>
+    <p class="calc-note">Zero-commission local estimate (traditional R&amp;D consultants charge 15%–25% of your refund). Seal contemporaneous lab proof offline in LabProof R&amp;D.</p>
+    <div class="calc-ctas"><a class="btn" href="https://apps.apple.com/app/id6851665012">Seal Lab Proof on iPhone &amp; Mac</a><a class="btn btn-ghost" href="/checklist">Free 4-Country Audit Checklist</a></div>
+  </div>
+</div>
+<script>
+(function(){
+  const fmt=n=>Math.max(0,Math.round(n)).toLocaleString('en-US');
+  function run(){
+    const reg=document.getElementById('i_reg').value,
+          w=+document.getElementById('i_w').value, m=+document.getElementById('i_m').value,
+          c=+document.getElementById('i_c').value, tot=Math.max(w+m+c,+document.getElementById('i_tot').value);
+    const sym = reg==='UK'?'£':(reg==='AU'?'A$':(reg==='CA'?'C$':'$'));
+    document.querySelectorAll('.cur').forEach(el=>el.textContent=sym);
+    document.getElementById('v_w').textContent=fmt(w);
+    document.getElementById('v_m').textContent=fmt(m);
+    document.getElementById('v_c').textContent=fmt(c);
+    document.getElementById('v_tot').textContent=fmt(tot);
+    let qre=0, cred=0, rule='', adj='', gate='';
+    if(reg==='US'){
+      qre = w + m + c * 0.65;
+      cred = Math.min(500000, qre * 0.10); // conservative ~10% net effective after §280C(c) (or up to $500K §41(h) QSB FICA offset)
+      rule = 'US IRS §41 (~10% Net §280C • Up to $500K QSB Payroll Offset)';
+      adj = '65% Contractor QRE Cap (' + sym + fmt(c*0.65) + ')';
+      gate = qre > 1500000 ? 'Form 6765 Section G MANDATORY' : 'Section G Optional (<$1.5M QRE Threshold)';
+    } else if(reg==='UK'){
+      qre = w + m + c * 0.65;
+      const inten = qre / Math.max(1, tot);
+      if(inten >= 0.30){
+        cred = qre * 0.2697;
+        rule = 'UK HMRC ERIS Eligible (' + Math.round(inten*100) + '% R&D Intensity >= 30%)';
+      } else {
+        cred = qre * 0.156; // midpoint between 15.0% (25% Main CT) and 16.2% (19% Small Profits CT) on 20% Merged RDEC
+        rule = 'UK Merged RDEC (15.0%–16.2% Net • Intensity ' + Math.round(inten*100) + '%)';
+      }
+      adj = '65% Unconnected UK-Qualifying Subcontractor Cap';
+      gate = 'Mandatory HMRC AIF Prior to CT600 + Competent Prof.';
+    } else if(reg==='CA'){
+      const proxy = w * 0.55;
+      qre = w + proxy + m + c * 0.80;
+      const enhQre = Math.min(6000000, qre); // Enhanced C$6M CCPC 35% expenditure limit
+      cred = enhQre * 0.35 + Math.max(0, qre - 6000000) * 0.15;
+      rule = 'Canada CRA SR&ED (35% Refundable CCPC ITC up to C$6M QRE)';
+      adj = '+55% Proxy Overhead (' + sym + fmt(proxy) + ') & 80% Sub Cap';
+      gate = 'Form T661 Strict 350 / 700 / 350 Word Limits';
+    } else {
+      qre = w + m + c;
+      cred = qre >= 20000 ? qre * 0.435 : 0;
+      rule = 'Australia ATO / AusIndustry R&DTI (43.5% Refundable <A$20M)';
+      adj = qre >= 20000 ? 'Meets A$20,000 Minimum Spend Threshold' : 'Below A$20K Threshold';
+      gate = 'Register Within 10 Months After FY End';
+    }
+    document.getElementById('r_rule').textContent = rule;
+    document.getElementById('r_qre').textContent = sym + fmt(qre);
+    document.getElementById('r_credit').textContent = sym + fmt(cred);
+    document.getElementById('r_adj').textContent = adj;
+    document.getElementById('r_gate').textContent = gate;
+  }
+  ['i_reg','i_w','i_m','i_c','i_tot'].forEach(id=>document.getElementById(id).addEventListener('input',run));
+  run();
+})();
+</script></div>
+
+  <section class="standalone-only" style="padding-top:34px;">
+    <h2 style="font-size:1.45rem;font-weight:900;margin-bottom:6px;">2026–2027 Statutory Deep-Dive Guides &amp; Worked Audit Math (LabProof R&amp;D)</h2>
+    <p style="color:var(--muted);font-size:0.92rem;">Exact IRC / HMRC / CRA / ATO / CFR citations, worked tables, and copy-paste templates:</p>
+    <div class="guide-list-mini"><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/irs-form-6765-section-g-2026-2027-guide" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">United States • IRC §41 &amp; Form 6765</small><strong>IRS Form 6765 Section G (2026–2027): Business Component Reporting, $1.5M Exemption &amp; $500K QSB Payroll Offset</strong><span>What the IRS now expects per business component on revamped Form 6765—and how pre-revenue startups offset up to $500,000/yr in FICA payroll taxes.</span></a><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/uk-hmrc-eris-27-percent-aif-compliance" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">United Kingdom • HMRC ERIS &amp; Merged Scheme</small><strong>UK HMRC ERIS (27% Credit at 30% Intensity) vs. Merged RDEC &amp; Mandatory AIF Filing Guide</strong><span>How the 30% R&amp;D intensity cliff separates 27% ERIS cash credits from 16.2% Merged RDEC—plus the mandatory Additional Information Form (AIF) checklist.</span></a><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/canada-sred-t661-word-limits-australia-rdti" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">Canada SR&amp;ED (T661) &amp; Australia R&amp;DTI (43.5%)</small><strong>Canada CRA Form T661 (350/700/350 Word Caps) &amp; Australia 43.5% R&amp;DTI Contemporaneous Log Guide</strong><span>Exact word limits, proxy overhead math, and contemporaneous hypothesis logging for Canadian SR&amp;ED (35%+) and Australian R&amp;DTI (43.5%).</span></a><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/canada-sred-c6m-expenditure-limit-capital-equipment-2026-2027" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">Canada CRA SR&amp;ED Reform • C$6,000,000 Limit</small><strong>Canada 2026–2027 SR&amp;ED Overhaul: C$6,000,000 Enhanced 35% Expenditure Limit &amp; Restored Capital Equipment Math</strong><span>Canada doubled the enhanced 35% refundable SR&amp;ED expenditure ceiling toward C$6M and restored capital R&amp;D equipment eligibility—see the exact T661 math.</span></a><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/us-section-174a-domestic-rd-expensing-vs-280c-election" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">US IRC §174A &amp; §280C(c) • Form 6765 Strategy</small><strong>US Domestic R&amp;D Immediate Expensing vs. Offshore 15-Year Amortization &amp; the Form 6765 IRC §280C(c) Election</strong><span>Why forgetting to check the IRC §280C(c) box on an original timely tax return permanently alters your taxable income—and why US vs. foreign engineer location matters.</span></a><a class="guide-mini-card" href="https://labproof-site.745791315.workers.dev/guides/australia-rdti-30-april-deadline-advance-overseas-finding" target="_blank" rel="noopener"><small style="color:var(--accent);font-weight:800;font-size:0.72rem;text-transform:uppercase;">Australia AusIndustry • 30 April Registration Cliff</small><strong>Australia 43.5% R&amp;DTI 30 April Deadline: Core vs. Supporting Activities &amp; Why Late Registration Has Zero Appeal</strong><span>Missing 30 April by 24 hours forfeits your entire 43.5% ATO cash refund—and claiming &#x27;Supporting Activities&#x27; without a valid &#x27;Core Activity&#x27; fails audit.</span></a></div>
+  </section>
+
+  <p class="standalone-only" style="margin-top:28px;font-size:0.80rem;color:var(--muted);">LabProof R&amp;D is a contemporaneous engineering record-keeping and R&amp;D documentation tool. It does not provide regulated tax, legal, accounting, or R&amp;D tax-agent advice. Review all claims with a qualified CPA, Chartered Tax Adviser, or Registered R&amp;D Tax Agent.</p>
+</main>
+<script>window.__WB_URL = "https://github.com/zuohao123/2026-2027-tax-policy-audit-templates/raw/main/workbooks/02_4Country_RD_Tax_Credit_Form6765_ERIS_SRED_RDTI.xlsx";</script>
+<script>
+(function(){
+  const isEmbed = new URLSearchParams(window.location.search).get('embed') === '1';
+  if(isEmbed){ document.body.classList.add('is-embed'); }
+  const wrap = document.querySelector('.calc-wrap');
+  if(!wrap) return;
+  const ctrls = wrap.querySelectorAll('[id^="i_"]');
+  ctrls.forEach(el => {
+    if(el.type === 'range' && !el.dataset.numBound){
+      el.dataset.numBound = '1';
+      const origStep = el.getAttribute('step') || '1';
+      const row = document.createElement('div');
+      row.className = 'slider-num-row';
+      el.parentNode.insertBefore(row, el);
+      row.appendChild(el);
+      const num = document.createElement('input');
+      num.type = 'number';
+      num.className = 'num-exact';
+      num.min = el.min || '0';
+      num.max = String(Math.max(+el.max || 1000000, (+el.max || 1000) * 3));
+      num.step = 'any';
+      num.value = el.value;
+      num.setAttribute('aria-label', 'Exact numeric value');
+      row.appendChild(num);
+      el.addEventListener('pointerdown', () => { el.step = origStep; });
+      el.addEventListener('input', () => { if(document.activeElement !== num) num.value = el.value; });
+      num.addEventListener('input', () => {
+        const v = parseFloat(num.value);
+        if(isNaN(v)) return;
+        if(v > +el.max) el.max = String(v);
+        if(v < +el.min && v >= 0) el.min = String(v);
+        el.step = 'any';
+        el.value = String(v);
+        el.dispatchEvent(new Event('input', {bubbles:true}));
+      });
+    }
+  });
+  const params = new URLSearchParams(window.location.search);
+  let restored = false;
+  ctrls.forEach(el => {
+    if(params.has(el.id)){
+      const pv = parseFloat(params.get(el.id));
+      if(el.type === 'range' && !isNaN(pv)){
+        if(pv > +el.max) el.max = String(pv);
+        el.step = 'any';
+      }
+      el.value = params.get(el.id);
+      const sib = el.parentNode && el.parentNode.querySelector('.num-exact');
+      if(sib) sib.value = el.value;
+      restored = true;
+    }
+  });
+  if(restored && ctrls.length) ctrls[0].dispatchEvent(new Event('input', {bubbles:true}));
+
+  // Rewrite any internal App Store or relative template links inside embedded calc_html to clean absolute URLs
+  wrap.querySelectorAll('a[href="/template.xlsx"]').forEach(a => { a.href = window.__WB_URL; });
+  function postHeight(){
+    if(window.parent && window.parent !== window){
+      window.parent.postMessage({ type: 'pv_calc_height', h: document.documentElement.scrollHeight }, '*');
+    }
+  }
+  window.addEventListener('load', postHeight);
+  window.addEventListener('resize', postHeight);
+  setTimeout(postHeight, 120);
+})();
+</script>
+</body>
+</html>
